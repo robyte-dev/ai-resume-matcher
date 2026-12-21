@@ -1,0 +1,3479 @@
+[
+  {
+    "candidate_id": "C0001",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Node.js",
+      "JS",
+      "fastapi"
+    ],
+    "resume_text": "Hana Bekele is a software professional based in Mekelle with 3 years of experience. Skills include Node.js, JS, fastapi.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0002",
+    "city": "Hawassa",
+    "raw_skills": [
+      "FastAPI",
+      "GIT",
+      "Python"
+    ],
+    "resume_text": "Abebe Bekele is a software professional based in Hawassa with 3 years of experience. Skills include FastAPI, GIT, Python.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0003",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "css",
+      "Docker",
+      "Java"
+    ],
+    "resume_text": "Rahel Tadesse is a software professional based in Addis Ababa with 12 years of experience. Skills include css, Docker, Java.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0004",
+    "city": "Hawassa",
+    "raw_skills": [
+      "JAVA",
+      "CSS"
+    ],
+    "resume_text": "Meron Tesfaye is a software professional based in Hawassa with 6 years of experience. Skills include JAVA, CSS.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0005",
+    "city": "Jimma",
+    "raw_skills": [
+      "HTML",
+      "Git",
+      "Java",
+      "react"
+    ],
+    "resume_text": "Rahel Tesfaye is a software professional based in Jimma with 1 years of experience. Skills include HTML, Git, Java, react.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0006",
+    "city": "Hawassa",
+    "raw_skills": [
+      "Amazon Web Services",
+      "html",
+      "Java",
+      "NodeJS"
+    ],
+    "resume_text": "Hana Mekonnen is a software professional based in Hawassa with 6 years of experience. Skills include Amazon Web Services, html, Java, NodeJS.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0007",
+    "city": "Adama",
+    "raw_skills": [
+      "Docker",
+      "SQL",
+      "FastAPI",
+      "react",
+      "JAVA"
+    ],
+    "resume_text": "Hana Kebede is a software professional based in Adama with 2 years of experience. Skills include Docker, SQL, FastAPI, react, JAVA.",
+    "years_exp": 2
+  },
+  {
+    "candidate_id": "C0008",
+    "city": "Adama",
+    "raw_skills": [
+      "ReactJS",
+      "html",
+      "AWS",
+      "docker"
+    ],
+    "resume_text": "Yonas Tesfaye is a software professional based in Adama with 9 years of experience. Skills include ReactJS, html, AWS, docker.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0009",
+    "city": "Mekelle",
+    "raw_skills": [
+      "GIT",
+      "Docker",
+      "Java",
+      "React",
+      "Node.js"
+    ],
+    "resume_text": "Dawit Mekonnen is a software professional based in Mekelle with 11 years of experience. Skills include GIT, Docker, Java, React, Node.js.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0010",
+    "city": "Hawassa",
+    "raw_skills": [
+      "Git",
+      "Amazon Web Services",
+      "fastapi",
+      "SQL",
+      "python"
+    ],
+    "resume_text": "Dawit Getachew is a software professional based in Hawassa with 6 years of experience. Skills include Git, Amazon Web Services, fastapi, SQL, python.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0011",
+    "city": "Gondar",
+    "raw_skills": [
+      "fastapi",
+      "Node.js",
+      "CSS",
+      "javascript"
+    ],
+    "resume_text": "Samuel Kebede is a software professional based in Gondar with 0 years of experience. Skills include fastapi, Node.js, CSS, javascript.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0012",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "javascript",
+      "Java"
+    ],
+    "resume_text": "Dawit Bekele is a software professional based in Dire Dawa with 7 years of experience. Skills include javascript, Java.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0013",
+    "city": "Hawassa",
+    "raw_skills": [
+      "JS",
+      "FastAPI",
+      "NodeJS",
+      "GIT",
+      "AWS"
+    ],
+    "resume_text": "Abebe Mekonnen is a software professional based in Hawassa with 1 years of experience. Skills include JS, FastAPI, NodeJS, GIT, AWS.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0014",
+    "city": "Mekelle",
+    "raw_skills": [
+      "AWS",
+      "FastAPI",
+      "CSS",
+      "javascript"
+    ],
+    "resume_text": "Daniel Mekonnen is a software professional based in Mekelle with 6 years of experience. Skills include AWS, FastAPI, CSS, javascript.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0015",
+    "city": "Adama",
+    "raw_skills": [
+      "CSS",
+      "HTML"
+    ],
+    "resume_text": "Abebe Mekonnen is a software professional based in Adama with 0 years of experience. Skills include CSS, HTML.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0016",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "SQL",
+      "HTML",
+      "Amazon Web Services"
+    ],
+    "resume_text": "Hana Bekele is a software professional based in Dire Dawa with 1 years of experience. Skills include SQL, HTML, Amazon Web Services.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0017",
+    "city": "Jimma",
+    "raw_skills": [
+      "javascript",
+      "html"
+    ],
+    "resume_text": "Sara Haile is a software professional based in Jimma with 3 years of experience. Skills include javascript, html.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0018",
+    "city": "Gondar",
+    "raw_skills": [
+      "HTML",
+      "CSS"
+    ],
+    "resume_text": "Samuel Getachew is a software professional based in Gondar with 11 years of experience. Skills include HTML, CSS.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0019",
+    "city": "Hawassa",
+    "raw_skills": [
+      "React",
+      "fastapi",
+      "AWS"
+    ],
+    "resume_text": "Samuel Alemu is a software professional based in Hawassa with 3 years of experience. Skills include React, fastapi, AWS.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0020",
+    "city": "Adama",
+    "raw_skills": [
+      "FastAPI",
+      "JavaScript",
+      "Python",
+      "css",
+      "GIT"
+    ],
+    "resume_text": "Yonas Haile is a software professional based in Adama with 1 years of experience. Skills include FastAPI, JavaScript, Python, css, GIT.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0021",
+    "city": "Jimma",
+    "raw_skills": [
+      "docker",
+      "python",
+      "css"
+    ],
+    "resume_text": "Rahel Mekonnen is a software professional based in Jimma with 0 years of experience. Skills include docker, python, css.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0022",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "React",
+      "PYTHON",
+      "GIT",
+      "FastAPI"
+    ],
+    "resume_text": "Samuel Haile is a software professional based in Bahir Dar with 3 years of experience. Skills include React, PYTHON, GIT, FastAPI.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0023",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Node.js",
+      "JS"
+    ],
+    "resume_text": "Abebe Haile is a software professional based in Bahir Dar with 0 years of experience. Skills include Node.js, JS.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0024",
+    "city": "Hawassa",
+    "raw_skills": [
+      "Git",
+      "css",
+      "PYTHON"
+    ],
+    "resume_text": "Sara Getachew is a software professional based in Hawassa with 9 years of experience. Skills include Git, css, PYTHON.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0025",
+    "city": "Mekelle",
+    "raw_skills": [
+      "ReactJS",
+      "sql",
+      "docker",
+      "NodeJS"
+    ],
+    "resume_text": "Liya Alemu is a software professional based in Mekelle with 3 years of experience. Skills include ReactJS, sql, docker, NodeJS.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0026",
+    "city": "Gondar",
+    "raw_skills": [
+      "JavaScript",
+      "fastapi"
+    ],
+    "resume_text": "Hana Bekele is a software professional based in Gondar with 9 years of experience. Skills include JavaScript, fastapi.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0027",
+    "city": "Hawassa",
+    "raw_skills": [
+      "sql",
+      "Node.js",
+      "Amazon Web Services",
+      "FastAPI"
+    ],
+    "resume_text": "Dawit Alemu is a software professional based in Hawassa with 3 years of experience. Skills include sql, Node.js, Amazon Web Services, FastAPI.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0028",
+    "city": "Hawassa",
+    "raw_skills": [
+      "SQL",
+      "css",
+      "Git"
+    ],
+    "resume_text": "Dawit Tadesse is a software professional based in Hawassa with 1 years of experience. Skills include SQL, css, Git.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0029",
+    "city": "Mekelle",
+    "raw_skills": [
+      "html",
+      "Docker"
+    ],
+    "resume_text": "Yonas Haile is a software professional based in Mekelle with 0 years of experience. Skills include html, Docker.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0030",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Node.js",
+      "AWS",
+      "FastAPI",
+      "Docker"
+    ],
+    "resume_text": "Abebe Alemu is a software professional based in Bahir Dar with 10 years of experience. Skills include Node.js, AWS, FastAPI, Docker.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0031",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "docker",
+      "NodeJS",
+      "Python"
+    ],
+    "resume_text": "Daniel Bekele is a software professional based in Dire Dawa with 9 years of experience. Skills include docker, NodeJS, Python.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0032",
+    "city": "Adama",
+    "raw_skills": [
+      "JAVA",
+      "FastAPI"
+    ],
+    "resume_text": "Meron Mekonnen is a software professional based in Adama with 10 years of experience. Skills include JAVA, FastAPI.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0033",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "NodeJS",
+      "Java"
+    ],
+    "resume_text": "Sara Kebede is a software professional based in Bahir Dar with 6 years of experience. Skills include NodeJS, Java.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0034",
+    "city": "Hawassa",
+    "raw_skills": [
+      "AWS",
+      "react"
+    ],
+    "resume_text": "Yonas Kebede is a software professional based in Hawassa with 6 years of experience. Skills include AWS, react.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0035",
+    "city": "Adama",
+    "raw_skills": [
+      "html",
+      "react"
+    ],
+    "resume_text": "Meron Tadesse is a software professional based in Adama with 3 years of experience. Skills include html, react.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0036",
+    "city": "Mekelle",
+    "raw_skills": [
+      "html",
+      "FastAPI",
+      "JAVA",
+      "Python",
+      "JavaScript"
+    ],
+    "resume_text": "Yonas Tesfaye is a software professional based in Mekelle with 5 years of experience. Skills include html, FastAPI, JAVA, Python, JavaScript.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0037",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "docker",
+      "Git",
+      "fastapi",
+      "JavaScript"
+    ],
+    "resume_text": "Liya Getachew is a software professional based in Dire Dawa with 11 years of experience. Skills include docker, Git, fastapi, JavaScript.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0038",
+    "city": "Adama",
+    "raw_skills": [
+      "JS",
+      "html",
+      "JAVA",
+      "GIT",
+      "css"
+    ],
+    "resume_text": "Samuel Bekele is a software professional based in Adama with 5 years of experience. Skills include JS, html, JAVA, GIT, css.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0039",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "HTML",
+      "docker",
+      "NodeJS",
+      "SQL",
+      "css"
+    ],
+    "resume_text": "Samuel Tadesse is a software professional based in Bahir Dar with 3 years of experience. Skills include HTML, docker, NodeJS, SQL, css.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0040",
+    "city": "Gondar",
+    "raw_skills": [
+      "HTML",
+      "react",
+      "fastapi",
+      "AWS",
+      "Node.js"
+    ],
+    "resume_text": "Liya Alemu is a software professional based in Gondar with 7 years of experience. Skills include HTML, react, fastapi, AWS, Node.js.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0041",
+    "city": "Adama",
+    "raw_skills": [
+      "python",
+      "ReactJS"
+    ],
+    "resume_text": "Yonas Mekonnen is a software professional based in Adama with 2 years of experience. Skills include python, ReactJS.",
+    "years_exp": 2
+  },
+  {
+    "candidate_id": "C0042",
+    "city": "Jimma",
+    "raw_skills": [
+      "css",
+      "Docker",
+      "AWS"
+    ],
+    "resume_text": "Hana Haile is a software professional based in Jimma with 10 years of experience. Skills include css, Docker, AWS.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0043",
+    "city": "Jimma",
+    "raw_skills": [
+      "CSS",
+      "FastAPI",
+      "AWS"
+    ],
+    "resume_text": "Abebe Tesfaye is a software professional based in Jimma with 3 years of experience. Skills include CSS, FastAPI, AWS.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0044",
+    "city": "Gondar",
+    "raw_skills": [
+      "Amazon Web Services",
+      "Git",
+      "fastapi",
+      "docker"
+    ],
+    "resume_text": "Rahel Kebede is a software professional based in Gondar with 10 years of experience. Skills include Amazon Web Services, Git, fastapi, docker.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0045",
+    "city": "Mekelle",
+    "raw_skills": [
+      "html",
+      "React",
+      "sql",
+      "Amazon Web Services",
+      "javascript"
+    ],
+    "resume_text": "Yonas Mekonnen is a software professional based in Mekelle with 12 years of experience. Skills include html, React, sql, Amazon Web Services, javascript.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0046",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Docker",
+      "NodeJS",
+      "react"
+    ],
+    "resume_text": "Daniel Tesfaye is a software professional based in Bahir Dar with 2 years of experience. Skills include Docker, NodeJS, react.",
+    "years_exp": 2
+  },
+  {
+    "candidate_id": "C0047",
+    "city": "Jimma",
+    "raw_skills": [
+      "Docker",
+      "css",
+      "GIT"
+    ],
+    "resume_text": "Meron Haile is a software professional based in Jimma with 0 years of experience. Skills include Docker, css, GIT.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0048",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Docker",
+      "fastapi",
+      "html",
+      "react",
+      "AWS"
+    ],
+    "resume_text": "Abebe Alemu is a software professional based in Mekelle with 12 years of experience. Skills include Docker, fastapi, html, react, AWS.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0049",
+    "city": "Jimma",
+    "raw_skills": [
+      "AWS",
+      "NodeJS",
+      "Git"
+    ],
+    "resume_text": "Samuel Alemu is a software professional based in Jimma with 11 years of experience. Skills include AWS, NodeJS, Git.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0050",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "python",
+      "SQL",
+      "docker"
+    ],
+    "resume_text": "Hana Getachew is a software professional based in Bahir Dar with 7 years of experience. Skills include python, SQL, docker.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0051",
+    "city": "Jimma",
+    "raw_skills": [
+      "sql",
+      "JavaScript",
+      "AWS",
+      "PYTHON",
+      "FastAPI"
+    ],
+    "resume_text": "Meron Alemu is a software professional based in Jimma with 4 years of experience. Skills include sql, JavaScript, AWS, PYTHON, FastAPI.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0052",
+    "city": "Adama",
+    "raw_skills": [
+      "ReactJS",
+      "Node.js",
+      "AWS"
+    ],
+    "resume_text": "Abebe Mekonnen is a software professional based in Adama with 0 years of experience. Skills include ReactJS, Node.js, AWS.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0053",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "Node.js",
+      "SQL"
+    ],
+    "resume_text": "Rahel Tadesse is a software professional based in Dire Dawa with 2 years of experience. Skills include Node.js, SQL.",
+    "years_exp": 2
+  },
+  {
+    "candidate_id": "C0054",
+    "city": "Jimma",
+    "raw_skills": [
+      "JavaScript",
+      "GIT",
+      "ReactJS"
+    ],
+    "resume_text": "Yonas Getachew is a software professional based in Jimma with 11 years of experience. Skills include JavaScript, GIT, ReactJS.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0055",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "HTML",
+      "JAVA",
+      "javascript",
+      "FastAPI",
+      "css"
+    ],
+    "resume_text": "Liya Tesfaye is a software professional based in Addis Ababa with 5 years of experience. Skills include HTML, JAVA, javascript, FastAPI, css.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0056",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "css",
+      "fastapi",
+      "sql"
+    ],
+    "resume_text": "Meron Haile is a software professional based in Bahir Dar with 6 years of experience. Skills include css, fastapi, sql.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0057",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "SQL",
+      "Amazon Web Services"
+    ],
+    "resume_text": "Liya Tadesse is a software professional based in Dire Dawa with 3 years of experience. Skills include SQL, Amazon Web Services.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0058",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "JAVA",
+      "NodeJS",
+      "Amazon Web Services",
+      "ReactJS",
+      "css"
+    ],
+    "resume_text": "Liya Getachew is a software professional based in Dire Dawa with 0 years of experience. Skills include JAVA, NodeJS, Amazon Web Services, ReactJS, css.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0059",
+    "city": "Adama",
+    "raw_skills": [
+      "CSS",
+      "docker",
+      "Amazon Web Services"
+    ],
+    "resume_text": "Daniel Bekele is a software professional based in Adama with 1 years of experience. Skills include CSS, docker, Amazon Web Services.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0060",
+    "city": "Hawassa",
+    "raw_skills": [
+      "docker",
+      "react",
+      "sql"
+    ],
+    "resume_text": "Rahel Bekele is a software professional based in Hawassa with 4 years of experience. Skills include docker, react, sql.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0061",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "SQL",
+      "css",
+      "HTML",
+      "ReactJS",
+      "JS"
+    ],
+    "resume_text": "Samuel Alemu is a software professional based in Dire Dawa with 11 years of experience. Skills include SQL, css, HTML, ReactJS, JS.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0062",
+    "city": "Adama",
+    "raw_skills": [
+      "SQL",
+      "GIT",
+      "FastAPI",
+      "css",
+      "JavaScript"
+    ],
+    "resume_text": "Dawit Mekonnen is a software professional based in Adama with 11 years of experience. Skills include SQL, GIT, FastAPI, css, JavaScript.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0063",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "python",
+      "FastAPI"
+    ],
+    "resume_text": "Yonas Bekele is a software professional based in Bahir Dar with 4 years of experience. Skills include python, FastAPI.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0064",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "AWS",
+      "CSS",
+      "html",
+      "JAVA"
+    ],
+    "resume_text": "Rahel Tesfaye is a software professional based in Addis Ababa with 9 years of experience. Skills include AWS, CSS, html, JAVA.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0065",
+    "city": "Jimma",
+    "raw_skills": [
+      "Git",
+      "HTML"
+    ],
+    "resume_text": "Hana Tesfaye is a software professional based in Jimma with 7 years of experience. Skills include Git, HTML.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0066",
+    "city": "Hawassa",
+    "raw_skills": [
+      "FastAPI",
+      "docker"
+    ],
+    "resume_text": "Dawit Tadesse is a software professional based in Hawassa with 3 years of experience. Skills include FastAPI, docker.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0067",
+    "city": "Mekelle",
+    "raw_skills": [
+      "SQL",
+      "Git",
+      "html",
+      "PYTHON",
+      "JavaScript"
+    ],
+    "resume_text": "Rahel Haile is a software professional based in Mekelle with 9 years of experience. Skills include SQL, Git, html, PYTHON, JavaScript.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0068",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "NodeJS",
+      "python"
+    ],
+    "resume_text": "Dawit Mekonnen is a software professional based in Bahir Dar with 8 years of experience. Skills include NodeJS, python.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0069",
+    "city": "Mekelle",
+    "raw_skills": [
+      "SQL",
+      "CSS",
+      "Amazon Web Services"
+    ],
+    "resume_text": "Liya Haile is a software professional based in Mekelle with 0 years of experience. Skills include SQL, CSS, Amazon Web Services.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0070",
+    "city": "Jimma",
+    "raw_skills": [
+      "HTML",
+      "Node.js",
+      "SQL"
+    ],
+    "resume_text": "Liya Mekonnen is a software professional based in Jimma with 1 years of experience. Skills include HTML, Node.js, SQL.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0071",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Amazon Web Services",
+      "sql"
+    ],
+    "resume_text": "Dawit Tadesse is a software professional based in Mekelle with 7 years of experience. Skills include Amazon Web Services, sql.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0072",
+    "city": "Gondar",
+    "raw_skills": [
+      "docker",
+      "Java"
+    ],
+    "resume_text": "Daniel Haile is a software professional based in Gondar with 1 years of experience. Skills include docker, Java.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0073",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "GIT",
+      "python",
+      "Node.js",
+      "Amazon Web Services"
+    ],
+    "resume_text": "Hana Mekonnen is a software professional based in Addis Ababa with 12 years of experience. Skills include GIT, python, Node.js, Amazon Web Services.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0074",
+    "city": "Gondar",
+    "raw_skills": [
+      "JAVA",
+      "css",
+      "javascript",
+      "NodeJS",
+      "HTML"
+    ],
+    "resume_text": "Rahel Tesfaye is a software professional based in Gondar with 5 years of experience. Skills include JAVA, css, javascript, NodeJS, HTML.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0075",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "JS",
+      "docker",
+      "fastapi",
+      "Python"
+    ],
+    "resume_text": "Rahel Tesfaye is a software professional based in Dire Dawa with 4 years of experience. Skills include JS, docker, fastapi, Python.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0076",
+    "city": "Gondar",
+    "raw_skills": [
+      "python",
+      "react",
+      "sql",
+      "FastAPI",
+      "Node.js"
+    ],
+    "resume_text": "Sara Alemu is a software professional based in Gondar with 10 years of experience. Skills include python, react, sql, FastAPI, Node.js.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0077",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "FastAPI",
+      "Docker"
+    ],
+    "resume_text": "Liya Mekonnen is a software professional based in Bahir Dar with 4 years of experience. Skills include FastAPI, Docker.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0078",
+    "city": "Hawassa",
+    "raw_skills": [
+      "Amazon Web Services",
+      "sql",
+      "fastapi"
+    ],
+    "resume_text": "Hana Haile is a software professional based in Hawassa with 10 years of experience. Skills include Amazon Web Services, sql, fastapi.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0079",
+    "city": "Gondar",
+    "raw_skills": [
+      "Docker",
+      "React",
+      "GIT"
+    ],
+    "resume_text": "Rahel Mekonnen is a software professional based in Gondar with 8 years of experience. Skills include Docker, React, GIT.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0080",
+    "city": "Mekelle",
+    "raw_skills": [
+      "CSS",
+      "sql",
+      "GIT",
+      "Amazon Web Services"
+    ],
+    "resume_text": "Samuel Alemu is a software professional based in Mekelle with 0 years of experience. Skills include CSS, sql, GIT, Amazon Web Services.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0081",
+    "city": "Gondar",
+    "raw_skills": [
+      "css",
+      "React",
+      "GIT"
+    ],
+    "resume_text": "Meron Getachew is a software professional based in Gondar with 5 years of experience. Skills include css, React, GIT.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0082",
+    "city": "Gondar",
+    "raw_skills": [
+      "Docker",
+      "html",
+      "Node.js",
+      "Amazon Web Services",
+      "Python"
+    ],
+    "resume_text": "Abebe Alemu is a software professional based in Gondar with 11 years of experience. Skills include Docker, html, Node.js, Amazon Web Services, Python.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0083",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "Docker",
+      "html",
+      "NodeJS"
+    ],
+    "resume_text": "Daniel Haile is a software professional based in Addis Ababa with 11 years of experience. Skills include Docker, html, NodeJS.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0084",
+    "city": "Hawassa",
+    "raw_skills": [
+      "Java",
+      "HTML",
+      "Amazon Web Services",
+      "FastAPI",
+      "PYTHON"
+    ],
+    "resume_text": "Meron Getachew is a software professional based in Hawassa with 5 years of experience. Skills include Java, HTML, Amazon Web Services, FastAPI, PYTHON.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0085",
+    "city": "Hawassa",
+    "raw_skills": [
+      "Amazon Web Services",
+      "Node.js"
+    ],
+    "resume_text": "Hana Getachew is a software professional based in Hawassa with 12 years of experience. Skills include Amazon Web Services, Node.js.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0086",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "JAVA",
+      "Docker",
+      "Node.js",
+      "React"
+    ],
+    "resume_text": "Abebe Alemu is a software professional based in Addis Ababa with 4 years of experience. Skills include JAVA, Docker, Node.js, React.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0087",
+    "city": "Adama",
+    "raw_skills": [
+      "react",
+      "Amazon Web Services",
+      "SQL"
+    ],
+    "resume_text": "Hana Getachew is a software professional based in Adama with 7 years of experience. Skills include react, Amazon Web Services, SQL.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0088",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "JAVA",
+      "GIT",
+      "SQL",
+      "docker",
+      "html"
+    ],
+    "resume_text": "Rahel Tadesse is a software professional based in Bahir Dar with 1 years of experience. Skills include JAVA, GIT, SQL, docker, html.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0089",
+    "city": "Jimma",
+    "raw_skills": [
+      "GIT",
+      "sql",
+      "HTML",
+      "PYTHON"
+    ],
+    "resume_text": "Hana Mekonnen is a software professional based in Jimma with 9 years of experience. Skills include GIT, sql, HTML, PYTHON.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0090",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Git",
+      "JAVA",
+      "ReactJS"
+    ],
+    "resume_text": "Abebe Haile is a software professional based in Mekelle with 12 years of experience. Skills include Git, JAVA, ReactJS.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0091",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "python",
+      "GIT",
+      "JAVA",
+      "Node.js",
+      "JavaScript"
+    ],
+    "resume_text": "Dawit Tesfaye is a software professional based in Addis Ababa with 4 years of experience. Skills include python, GIT, JAVA, Node.js, JavaScript.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0092",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Amazon Web Services",
+      "SQL",
+      "Java",
+      "JavaScript"
+    ],
+    "resume_text": "Dawit Alemu is a software professional based in Mekelle with 2 years of experience. Skills include Amazon Web Services, SQL, Java, JavaScript.",
+    "years_exp": 2
+  },
+  {
+    "candidate_id": "C0093",
+    "city": "Hawassa",
+    "raw_skills": [
+      "python",
+      "sql",
+      "fastapi",
+      "JS",
+      "Amazon Web Services"
+    ],
+    "resume_text": "Samuel Alemu is a software professional based in Hawassa with 12 years of experience. Skills include python, sql, fastapi, JS, Amazon Web Services.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0094",
+    "city": "Gondar",
+    "raw_skills": [
+      "GIT",
+      "ReactJS",
+      "javascript",
+      "AWS"
+    ],
+    "resume_text": "Hana Mekonnen is a software professional based in Gondar with 0 years of experience. Skills include GIT, ReactJS, javascript, AWS.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0095",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "javascript",
+      "css",
+      "react",
+      "fastapi",
+      "Node.js"
+    ],
+    "resume_text": "Dawit Bekele is a software professional based in Addis Ababa with 4 years of experience. Skills include javascript, css, react, fastapi, Node.js.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0096",
+    "city": "Gondar",
+    "raw_skills": [
+      "sql",
+      "Python",
+      "JAVA",
+      "React",
+      "Amazon Web Services"
+    ],
+    "resume_text": "Samuel Tesfaye is a software professional based in Gondar with 9 years of experience. Skills include sql, Python, JAVA, React, Amazon Web Services.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0097",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "ReactJS",
+      "JavaScript",
+      "AWS",
+      "HTML"
+    ],
+    "resume_text": "Daniel Alemu is a software professional based in Addis Ababa with 6 years of experience. Skills include ReactJS, JavaScript, AWS, HTML.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0098",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "JS",
+      "FastAPI",
+      "React"
+    ],
+    "resume_text": "Meron Mekonnen is a software professional based in Bahir Dar with 12 years of experience. Skills include JS, FastAPI, React.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0099",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "Node.js",
+      "FastAPI",
+      "SQL"
+    ],
+    "resume_text": "Meron Kebede is a software professional based in Addis Ababa with 4 years of experience. Skills include Node.js, FastAPI, SQL.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0100",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "Git",
+      "JAVA",
+      "Python"
+    ],
+    "resume_text": "Dawit Bekele is a software professional based in Dire Dawa with 12 years of experience. Skills include Git, JAVA, Python.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0101",
+    "city": "Hawassa",
+    "raw_skills": [
+      "Amazon Web Services",
+      "CSS"
+    ],
+    "resume_text": "Dawit Getachew is a software professional based in Hawassa with 11 years of experience. Skills include Amazon Web Services, CSS.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0102",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "Amazon Web Services",
+      "html",
+      "python",
+      "Git"
+    ],
+    "resume_text": "Rahel Mekonnen is a software professional based in Addis Ababa with 11 years of experience. Skills include Amazon Web Services, html, python, Git.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0103",
+    "city": "Hawassa",
+    "raw_skills": [
+      "GIT",
+      "NodeJS",
+      "javascript",
+      "html"
+    ],
+    "resume_text": "Rahel Haile is a software professional based in Hawassa with 1 years of experience. Skills include GIT, NodeJS, javascript, html.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0104",
+    "city": "Hawassa",
+    "raw_skills": [
+      "HTML",
+      "css"
+    ],
+    "resume_text": "Rahel Getachew is a software professional based in Hawassa with 12 years of experience. Skills include HTML, css.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0105",
+    "city": "Jimma",
+    "raw_skills": [
+      "docker",
+      "css",
+      "javascript",
+      "Java",
+      "html"
+    ],
+    "resume_text": "Rahel Mekonnen is a software professional based in Jimma with 5 years of experience. Skills include docker, css, javascript, Java, html.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0106",
+    "city": "Hawassa",
+    "raw_skills": [
+      "JS",
+      "JAVA",
+      "Node.js",
+      "fastapi",
+      "python"
+    ],
+    "resume_text": "Hana Tesfaye is a software professional based in Hawassa with 1 years of experience. Skills include JS, JAVA, Node.js, fastapi, python.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0107",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Java",
+      "JavaScript",
+      "GIT",
+      "FastAPI"
+    ],
+    "resume_text": "Samuel Bekele is a software professional based in Mekelle with 9 years of experience. Skills include Java, JavaScript, GIT, FastAPI.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0108",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "Git",
+      "ReactJS",
+      "docker",
+      "FastAPI"
+    ],
+    "resume_text": "Hana Alemu is a software professional based in Dire Dawa with 1 years of experience. Skills include Git, ReactJS, docker, FastAPI.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0109",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Python",
+      "Node.js",
+      "HTML",
+      "Docker"
+    ],
+    "resume_text": "Dawit Tadesse is a software professional based in Mekelle with 5 years of experience. Skills include Python, Node.js, HTML, Docker.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0110",
+    "city": "Jimma",
+    "raw_skills": [
+      "Java",
+      "Node.js",
+      "CSS",
+      "SQL",
+      "Git"
+    ],
+    "resume_text": "Daniel Mekonnen is a software professional based in Jimma with 6 years of experience. Skills include Java, Node.js, CSS, SQL, Git.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0111",
+    "city": "Gondar",
+    "raw_skills": [
+      "AWS",
+      "Git",
+      "css",
+      "docker",
+      "SQL"
+    ],
+    "resume_text": "Hana Tadesse is a software professional based in Gondar with 10 years of experience. Skills include AWS, Git, css, docker, SQL.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0112",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Docker",
+      "Git",
+      "python"
+    ],
+    "resume_text": "Yonas Haile is a software professional based in Mekelle with 0 years of experience. Skills include Docker, Git, python.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0113",
+    "city": "Mekelle",
+    "raw_skills": [
+      "JavaScript",
+      "Python",
+      "Amazon Web Services",
+      "Docker"
+    ],
+    "resume_text": "Sara Kebede is a software professional based in Mekelle with 4 years of experience. Skills include JavaScript, Python, Amazon Web Services, Docker.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0114",
+    "city": "Hawassa",
+    "raw_skills": [
+      "docker",
+      "Python"
+    ],
+    "resume_text": "Daniel Alemu is a software professional based in Hawassa with 6 years of experience. Skills include docker, Python.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0115",
+    "city": "Jimma",
+    "raw_skills": [
+      "SQL",
+      "JS",
+      "docker",
+      "PYTHON",
+      "JAVA"
+    ],
+    "resume_text": "Meron Getachew is a software professional based in Jimma with 11 years of experience. Skills include SQL, JS, docker, PYTHON, JAVA.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0116",
+    "city": "Hawassa",
+    "raw_skills": [
+      "GIT",
+      "docker",
+      "FastAPI",
+      "javascript",
+      "HTML"
+    ],
+    "resume_text": "Hana Getachew is a software professional based in Hawassa with 3 years of experience. Skills include GIT, docker, FastAPI, javascript, HTML.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0117",
+    "city": "Adama",
+    "raw_skills": [
+      "Java",
+      "HTML",
+      "NodeJS",
+      "React"
+    ],
+    "resume_text": "Hana Tesfaye is a software professional based in Adama with 12 years of experience. Skills include Java, HTML, NodeJS, React.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0118",
+    "city": "Hawassa",
+    "raw_skills": [
+      "Amazon Web Services",
+      "Git",
+      "html",
+      "CSS",
+      "JAVA"
+    ],
+    "resume_text": "Dawit Kebede is a software professional based in Hawassa with 2 years of experience. Skills include Amazon Web Services, Git, html, CSS, JAVA.",
+    "years_exp": 2
+  },
+  {
+    "candidate_id": "C0119",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Java",
+      "fastapi"
+    ],
+    "resume_text": "Rahel Tadesse is a software professional based in Mekelle with 9 years of experience. Skills include Java, fastapi.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0120",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "sql",
+      "javascript",
+      "HTML",
+      "fastapi"
+    ],
+    "resume_text": "Rahel Haile is a software professional based in Addis Ababa with 0 years of experience. Skills include sql, javascript, HTML, fastapi.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0121",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "fastapi",
+      "Node.js",
+      "PYTHON",
+      "AWS",
+      "JavaScript"
+    ],
+    "resume_text": "Liya Mekonnen is a software professional based in Dire Dawa with 9 years of experience. Skills include fastapi, Node.js, PYTHON, AWS, JavaScript.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0122",
+    "city": "Gondar",
+    "raw_skills": [
+      "JAVA",
+      "css",
+      "sql"
+    ],
+    "resume_text": "Sara Haile is a software professional based in Gondar with 8 years of experience. Skills include JAVA, css, sql.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0123",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "javascript",
+      "FastAPI",
+      "docker",
+      "SQL"
+    ],
+    "resume_text": "Liya Bekele is a software professional based in Dire Dawa with 1 years of experience. Skills include javascript, FastAPI, docker, SQL.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0124",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "NodeJS",
+      "Git",
+      "JS",
+      "SQL",
+      "docker"
+    ],
+    "resume_text": "Liya Kebede is a software professional based in Dire Dawa with 4 years of experience. Skills include NodeJS, Git, JS, SQL, docker.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0125",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "Node.js",
+      "React",
+      "Java",
+      "AWS"
+    ],
+    "resume_text": "Daniel Alemu is a software professional based in Addis Ababa with 5 years of experience. Skills include Node.js, React, Java, AWS.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0126",
+    "city": "Hawassa",
+    "raw_skills": [
+      "HTML",
+      "JAVA"
+    ],
+    "resume_text": "Hana Tadesse is a software professional based in Hawassa with 8 years of experience. Skills include HTML, JAVA.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0127",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "css",
+      "Amazon Web Services",
+      "PYTHON"
+    ],
+    "resume_text": "Dawit Kebede is a software professional based in Bahir Dar with 11 years of experience. Skills include css, Amazon Web Services, PYTHON.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0128",
+    "city": "Mekelle",
+    "raw_skills": [
+      "React",
+      "fastapi",
+      "css",
+      "sql",
+      "Amazon Web Services"
+    ],
+    "resume_text": "Sara Haile is a software professional based in Mekelle with 12 years of experience. Skills include React, fastapi, css, sql, Amazon Web Services.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0129",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "sql",
+      "PYTHON",
+      "AWS"
+    ],
+    "resume_text": "Samuel Getachew is a software professional based in Bahir Dar with 3 years of experience. Skills include sql, PYTHON, AWS.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0130",
+    "city": "Mekelle",
+    "raw_skills": [
+      "SQL",
+      "Amazon Web Services",
+      "FastAPI"
+    ],
+    "resume_text": "Daniel Tesfaye is a software professional based in Mekelle with 1 years of experience. Skills include SQL, Amazon Web Services, FastAPI.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0131",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "python",
+      "Docker",
+      "fastapi",
+      "Java",
+      "React"
+    ],
+    "resume_text": "Sara Haile is a software professional based in Dire Dawa with 0 years of experience. Skills include python, Docker, fastapi, Java, React.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0132",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "NodeJS",
+      "PYTHON",
+      "SQL"
+    ],
+    "resume_text": "Meron Tesfaye is a software professional based in Dire Dawa with 12 years of experience. Skills include NodeJS, PYTHON, SQL.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0133",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "SQL",
+      "ReactJS"
+    ],
+    "resume_text": "Rahel Haile is a software professional based in Addis Ababa with 1 years of experience. Skills include SQL, ReactJS.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0134",
+    "city": "Hawassa",
+    "raw_skills": [
+      "React",
+      "sql",
+      "JS",
+      "PYTHON"
+    ],
+    "resume_text": "Liya Getachew is a software professional based in Hawassa with 12 years of experience. Skills include React, sql, JS, PYTHON.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0135",
+    "city": "Hawassa",
+    "raw_skills": [
+      "HTML",
+      "FastAPI"
+    ],
+    "resume_text": "Rahel Tesfaye is a software professional based in Hawassa with 7 years of experience. Skills include HTML, FastAPI.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0136",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "ReactJS",
+      "Git",
+      "docker",
+      "Node.js"
+    ],
+    "resume_text": "Yonas Getachew is a software professional based in Addis Ababa with 9 years of experience. Skills include ReactJS, Git, docker, Node.js.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0137",
+    "city": "Jimma",
+    "raw_skills": [
+      "html",
+      "docker"
+    ],
+    "resume_text": "Daniel Bekele is a software professional based in Jimma with 7 years of experience. Skills include html, docker.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0138",
+    "city": "Hawassa",
+    "raw_skills": [
+      "css",
+      "HTML",
+      "JavaScript"
+    ],
+    "resume_text": "Abebe Alemu is a software professional based in Hawassa with 5 years of experience. Skills include css, HTML, JavaScript.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0139",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "css",
+      "AWS",
+      "NodeJS",
+      "Git",
+      "JavaScript"
+    ],
+    "resume_text": "Meron Alemu is a software professional based in Bahir Dar with 12 years of experience. Skills include css, AWS, NodeJS, Git, JavaScript.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0140",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "fastapi",
+      "Amazon Web Services",
+      "SQL",
+      "PYTHON",
+      "react"
+    ],
+    "resume_text": "Sara Bekele is a software professional based in Dire Dawa with 4 years of experience. Skills include fastapi, Amazon Web Services, SQL, PYTHON, react.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0141",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "css",
+      "Amazon Web Services",
+      "docker",
+      "JAVA",
+      "Node.js"
+    ],
+    "resume_text": "Yonas Tesfaye is a software professional based in Dire Dawa with 6 years of experience. Skills include css, Amazon Web Services, docker, JAVA, Node.js.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0142",
+    "city": "Jimma",
+    "raw_skills": [
+      "FastAPI",
+      "SQL",
+      "JAVA"
+    ],
+    "resume_text": "Samuel Tesfaye is a software professional based in Jimma with 9 years of experience. Skills include FastAPI, SQL, JAVA.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0143",
+    "city": "Gondar",
+    "raw_skills": [
+      "NodeJS",
+      "Amazon Web Services",
+      "JAVA",
+      "HTML",
+      "Python"
+    ],
+    "resume_text": "Yonas Tadesse is a software professional based in Gondar with 9 years of experience. Skills include NodeJS, Amazon Web Services, JAVA, HTML, Python.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0144",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Git",
+      "HTML",
+      "AWS"
+    ],
+    "resume_text": "Samuel Alemu is a software professional based in Bahir Dar with 0 years of experience. Skills include Git, HTML, AWS.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0145",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "GIT",
+      "NodeJS"
+    ],
+    "resume_text": "Sara Alemu is a software professional based in Dire Dawa with 6 years of experience. Skills include GIT, NodeJS.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0146",
+    "city": "Hawassa",
+    "raw_skills": [
+      "fastapi",
+      "JAVA",
+      "Docker"
+    ],
+    "resume_text": "Meron Haile is a software professional based in Hawassa with 9 years of experience. Skills include fastapi, JAVA, Docker.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0147",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "FastAPI",
+      "JS",
+      "sql",
+      "GIT",
+      "AWS"
+    ],
+    "resume_text": "Hana Bekele is a software professional based in Bahir Dar with 7 years of experience. Skills include FastAPI, JS, sql, GIT, AWS.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0148",
+    "city": "Hawassa",
+    "raw_skills": [
+      "css",
+      "Amazon Web Services",
+      "JS"
+    ],
+    "resume_text": "Hana Kebede is a software professional based in Hawassa with 7 years of experience. Skills include css, Amazon Web Services, JS.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0149",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Java",
+      "FastAPI",
+      "React"
+    ],
+    "resume_text": "Hana Tadesse is a software professional based in Mekelle with 2 years of experience. Skills include Java, FastAPI, React.",
+    "years_exp": 2
+  },
+  {
+    "candidate_id": "C0150",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "AWS",
+      "fastapi",
+      "NodeJS",
+      "JS"
+    ],
+    "resume_text": "Sara Haile is a software professional based in Addis Ababa with 5 years of experience. Skills include AWS, fastapi, NodeJS, JS.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0151",
+    "city": "Jimma",
+    "raw_skills": [
+      "Node.js",
+      "JAVA"
+    ],
+    "resume_text": "Rahel Getachew is a software professional based in Jimma with 9 years of experience. Skills include Node.js, JAVA.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0152",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Node.js",
+      "Docker",
+      "FastAPI"
+    ],
+    "resume_text": "Rahel Alemu is a software professional based in Bahir Dar with 12 years of experience. Skills include Node.js, Docker, FastAPI.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0153",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Java",
+      "fastapi",
+      "SQL"
+    ],
+    "resume_text": "Yonas Kebede is a software professional based in Bahir Dar with 5 years of experience. Skills include Java, fastapi, SQL.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0154",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Git",
+      "FastAPI",
+      "JavaScript",
+      "html"
+    ],
+    "resume_text": "Daniel Tadesse is a software professional based in Bahir Dar with 10 years of experience. Skills include Git, FastAPI, JavaScript, html.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0155",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "html",
+      "Git"
+    ],
+    "resume_text": "Liya Bekele is a software professional based in Addis Ababa with 1 years of experience. Skills include html, Git.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0156",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "html",
+      "sql",
+      "Amazon Web Services",
+      "React"
+    ],
+    "resume_text": "Liya Getachew is a software professional based in Addis Ababa with 7 years of experience. Skills include html, sql, Amazon Web Services, React.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0157",
+    "city": "Gondar",
+    "raw_skills": [
+      "Amazon Web Services",
+      "ReactJS",
+      "JAVA",
+      "NodeJS",
+      "Git"
+    ],
+    "resume_text": "Abebe Kebede is a software professional based in Gondar with 6 years of experience. Skills include Amazon Web Services, ReactJS, JAVA, NodeJS, Git.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0158",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "JavaScript",
+      "SQL",
+      "Amazon Web Services",
+      "react",
+      "NodeJS"
+    ],
+    "resume_text": "Meron Tesfaye is a software professional based in Dire Dawa with 3 years of experience. Skills include JavaScript, SQL, Amazon Web Services, react, NodeJS.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0159",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "react",
+      "NodeJS",
+      "Amazon Web Services",
+      "fastapi"
+    ],
+    "resume_text": "Sara Kebede is a software professional based in Dire Dawa with 9 years of experience. Skills include react, NodeJS, Amazon Web Services, fastapi.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0160",
+    "city": "Jimma",
+    "raw_skills": [
+      "React",
+      "css",
+      "GIT",
+      "JAVA",
+      "python"
+    ],
+    "resume_text": "Abebe Tesfaye is a software professional based in Jimma with 8 years of experience. Skills include React, css, GIT, JAVA, python.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0161",
+    "city": "Hawassa",
+    "raw_skills": [
+      "sql",
+      "Java",
+      "docker"
+    ],
+    "resume_text": "Daniel Bekele is a software professional based in Hawassa with 6 years of experience. Skills include sql, Java, docker.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0162",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "JS",
+      "docker",
+      "FastAPI",
+      "AWS"
+    ],
+    "resume_text": "Abebe Mekonnen is a software professional based in Dire Dawa with 8 years of experience. Skills include JS, docker, FastAPI, AWS.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0163",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "fastapi",
+      "Java",
+      "Node.js",
+      "React"
+    ],
+    "resume_text": "Hana Getachew is a software professional based in Dire Dawa with 12 years of experience. Skills include fastapi, Java, Node.js, React.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0164",
+    "city": "Gondar",
+    "raw_skills": [
+      "NodeJS",
+      "Git",
+      "fastapi",
+      "css",
+      "JAVA"
+    ],
+    "resume_text": "Dawit Alemu is a software professional based in Gondar with 8 years of experience. Skills include NodeJS, Git, fastapi, css, JAVA.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0165",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Java",
+      "css"
+    ],
+    "resume_text": "Daniel Haile is a software professional based in Mekelle with 7 years of experience. Skills include Java, css.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0166",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "sql",
+      "HTML",
+      "GIT",
+      "React",
+      "PYTHON"
+    ],
+    "resume_text": "Liya Tadesse is a software professional based in Addis Ababa with 9 years of experience. Skills include sql, HTML, GIT, React, PYTHON.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0167",
+    "city": "Hawassa",
+    "raw_skills": [
+      "Amazon Web Services",
+      "Java"
+    ],
+    "resume_text": "Sara Bekele is a software professional based in Hawassa with 3 years of experience. Skills include Amazon Web Services, Java.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0168",
+    "city": "Jimma",
+    "raw_skills": [
+      "css",
+      "PYTHON",
+      "NodeJS",
+      "fastapi",
+      "react"
+    ],
+    "resume_text": "Samuel Mekonnen is a software professional based in Jimma with 8 years of experience. Skills include css, PYTHON, NodeJS, fastapi, react.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0169",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "HTML",
+      "CSS",
+      "sql",
+      "Amazon Web Services"
+    ],
+    "resume_text": "Dawit Haile is a software professional based in Dire Dawa with 8 years of experience. Skills include HTML, CSS, sql, Amazon Web Services.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0170",
+    "city": "Mekelle",
+    "raw_skills": [
+      "css",
+      "Amazon Web Services",
+      "JAVA"
+    ],
+    "resume_text": "Sara Tadesse is a software professional based in Mekelle with 11 years of experience. Skills include css, Amazon Web Services, JAVA.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0171",
+    "city": "Jimma",
+    "raw_skills": [
+      "Node.js",
+      "sql",
+      "python",
+      "html"
+    ],
+    "resume_text": "Yonas Tesfaye is a software professional based in Jimma with 6 years of experience. Skills include Node.js, sql, python, html.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0172",
+    "city": "Adama",
+    "raw_skills": [
+      "FastAPI",
+      "SQL",
+      "Node.js",
+      "JS"
+    ],
+    "resume_text": "Rahel Mekonnen is a software professional based in Adama with 8 years of experience. Skills include FastAPI, SQL, Node.js, JS.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0173",
+    "city": "Adama",
+    "raw_skills": [
+      "docker",
+      "Java"
+    ],
+    "resume_text": "Daniel Mekonnen is a software professional based in Adama with 0 years of experience. Skills include docker, Java.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0174",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Amazon Web Services",
+      "HTML",
+      "React",
+      "SQL",
+      "Java"
+    ],
+    "resume_text": "Dawit Bekele is a software professional based in Bahir Dar with 6 years of experience. Skills include Amazon Web Services, HTML, React, SQL, Java.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0175",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Amazon Web Services",
+      "Node.js",
+      "sql",
+      "python",
+      "fastapi"
+    ],
+    "resume_text": "Dawit Getachew is a software professional based in Bahir Dar with 0 years of experience. Skills include Amazon Web Services, Node.js, sql, python, fastapi.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0176",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "sql",
+      "ReactJS",
+      "javascript",
+      "Java",
+      "Node.js"
+    ],
+    "resume_text": "Daniel Haile is a software professional based in Bahir Dar with 8 years of experience. Skills include sql, ReactJS, javascript, Java, Node.js.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0177",
+    "city": "Adama",
+    "raw_skills": [
+      "Docker",
+      "FastAPI",
+      "Java",
+      "javascript",
+      "css"
+    ],
+    "resume_text": "Meron Tadesse is a software professional based in Adama with 2 years of experience. Skills include Docker, FastAPI, Java, javascript, css.",
+    "years_exp": 2
+  },
+  {
+    "candidate_id": "C0178",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Amazon Web Services",
+      "SQL",
+      "JAVA"
+    ],
+    "resume_text": "Sara Bekele is a software professional based in Mekelle with 6 years of experience. Skills include Amazon Web Services, SQL, JAVA.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0179",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "AWS",
+      "sql"
+    ],
+    "resume_text": "Meron Mekonnen is a software professional based in Addis Ababa with 10 years of experience. Skills include AWS, sql.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0180",
+    "city": "Hawassa",
+    "raw_skills": [
+      "Java",
+      "GIT",
+      "React",
+      "html"
+    ],
+    "resume_text": "Daniel Tadesse is a software professional based in Hawassa with 10 years of experience. Skills include Java, GIT, React, html.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0181",
+    "city": "Jimma",
+    "raw_skills": [
+      "fastapi",
+      "html",
+      "React",
+      "Git",
+      "JavaScript"
+    ],
+    "resume_text": "Liya Alemu is a software professional based in Jimma with 11 years of experience. Skills include fastapi, html, React, Git, JavaScript.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0182",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "fastapi",
+      "AWS",
+      "JS",
+      "react"
+    ],
+    "resume_text": "Daniel Mekonnen is a software professional based in Bahir Dar with 2 years of experience. Skills include fastapi, AWS, JS, react.",
+    "years_exp": 2
+  },
+  {
+    "candidate_id": "C0183",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Amazon Web Services",
+      "Git",
+      "python",
+      "fastapi",
+      "CSS"
+    ],
+    "resume_text": "Abebe Haile is a software professional based in Bahir Dar with 8 years of experience. Skills include Amazon Web Services, Git, python, fastapi, CSS.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0184",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "CSS",
+      "javascript",
+      "FastAPI",
+      "python"
+    ],
+    "resume_text": "Sara Tesfaye is a software professional based in Addis Ababa with 6 years of experience. Skills include CSS, javascript, FastAPI, python.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0185",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Java",
+      "Docker",
+      "Amazon Web Services",
+      "HTML",
+      "FastAPI"
+    ],
+    "resume_text": "Samuel Kebede is a software professional based in Bahir Dar with 12 years of experience. Skills include Java, Docker, Amazon Web Services, HTML, FastAPI.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0186",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "python",
+      "css",
+      "sql"
+    ],
+    "resume_text": "Daniel Getachew is a software professional based in Bahir Dar with 11 years of experience. Skills include python, css, sql.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0187",
+    "city": "Gondar",
+    "raw_skills": [
+      "SQL",
+      "ReactJS",
+      "javascript"
+    ],
+    "resume_text": "Sara Mekonnen is a software professional based in Gondar with 5 years of experience. Skills include SQL, ReactJS, javascript.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0188",
+    "city": "Adama",
+    "raw_skills": [
+      "JavaScript",
+      "GIT"
+    ],
+    "resume_text": "Liya Bekele is a software professional based in Adama with 3 years of experience. Skills include JavaScript, GIT.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0189",
+    "city": "Adama",
+    "raw_skills": [
+      "Docker",
+      "AWS"
+    ],
+    "resume_text": "Liya Bekele is a software professional based in Adama with 11 years of experience. Skills include Docker, AWS.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0190",
+    "city": "Mekelle",
+    "raw_skills": [
+      "GIT",
+      "CSS",
+      "Java",
+      "react"
+    ],
+    "resume_text": "Abebe Kebede is a software professional based in Mekelle with 3 years of experience. Skills include GIT, CSS, Java, react.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0191",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "html",
+      "CSS",
+      "docker"
+    ],
+    "resume_text": "Yonas Tadesse is a software professional based in Addis Ababa with 8 years of experience. Skills include html, CSS, docker.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0192",
+    "city": "Jimma",
+    "raw_skills": [
+      "sql",
+      "Docker",
+      "Node.js"
+    ],
+    "resume_text": "Samuel Alemu is a software professional based in Jimma with 6 years of experience. Skills include sql, Docker, Node.js.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0193",
+    "city": "Gondar",
+    "raw_skills": [
+      "Docker",
+      "fastapi",
+      "HTML",
+      "NodeJS",
+      "CSS"
+    ],
+    "resume_text": "Yonas Kebede is a software professional based in Gondar with 0 years of experience. Skills include Docker, fastapi, HTML, NodeJS, CSS.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0194",
+    "city": "Hawassa",
+    "raw_skills": [
+      "PYTHON",
+      "SQL",
+      "Docker"
+    ],
+    "resume_text": "Rahel Alemu is a software professional based in Hawassa with 8 years of experience. Skills include PYTHON, SQL, Docker.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0195",
+    "city": "Gondar",
+    "raw_skills": [
+      "SQL",
+      "PYTHON",
+      "react",
+      "Git"
+    ],
+    "resume_text": "Sara Mekonnen is a software professional based in Gondar with 3 years of experience. Skills include SQL, PYTHON, react, Git.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0196",
+    "city": "Jimma",
+    "raw_skills": [
+      "sql",
+      "docker",
+      "Amazon Web Services",
+      "fastapi"
+    ],
+    "resume_text": "Liya Mekonnen is a software professional based in Jimma with 3 years of experience. Skills include sql, docker, Amazon Web Services, fastapi.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0197",
+    "city": "Gondar",
+    "raw_skills": [
+      "Java",
+      "ReactJS",
+      "CSS",
+      "Git",
+      "Docker"
+    ],
+    "resume_text": "Daniel Haile is a software professional based in Gondar with 1 years of experience. Skills include Java, ReactJS, CSS, Git, Docker.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0198",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Java",
+      "react",
+      "docker"
+    ],
+    "resume_text": "Yonas Getachew is a software professional based in Mekelle with 2 years of experience. Skills include Java, react, docker.",
+    "years_exp": 2
+  },
+  {
+    "candidate_id": "C0199",
+    "city": "Gondar",
+    "raw_skills": [
+      "CSS",
+      "JAVA",
+      "Node.js"
+    ],
+    "resume_text": "Yonas Haile is a software professional based in Gondar with 7 years of experience. Skills include CSS, JAVA, Node.js.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0200",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "Python",
+      "Docker"
+    ],
+    "resume_text": "Daniel Bekele is a software professional based in Addis Ababa with 1 years of experience. Skills include Python, Docker.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0201",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "Java",
+      "Python",
+      "GIT",
+      "AWS",
+      "FastAPI"
+    ],
+    "resume_text": "Hana Kebede is a software professional based in Addis Ababa with 3 years of experience. Skills include Java, Python, GIT, AWS, FastAPI.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0202",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Node.js",
+      "JavaScript",
+      "html",
+      "fastapi",
+      "css"
+    ],
+    "resume_text": "Daniel Tadesse is a software professional based in Mekelle with 0 years of experience. Skills include Node.js, JavaScript, html, fastapi, css.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0203",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "Git",
+      "React",
+      "html",
+      "sql",
+      "javascript"
+    ],
+    "resume_text": "Samuel Tesfaye is a software professional based in Dire Dawa with 6 years of experience. Skills include Git, React, html, sql, javascript.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0204",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "CSS",
+      "NodeJS"
+    ],
+    "resume_text": "Daniel Haile is a software professional based in Addis Ababa with 10 years of experience. Skills include CSS, NodeJS.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0205",
+    "city": "Hawassa",
+    "raw_skills": [
+      "ReactJS",
+      "css"
+    ],
+    "resume_text": "Samuel Alemu is a software professional based in Hawassa with 8 years of experience. Skills include ReactJS, css.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0206",
+    "city": "Hawassa",
+    "raw_skills": [
+      "fastapi",
+      "Git",
+      "Python",
+      "Node.js"
+    ],
+    "resume_text": "Yonas Bekele is a software professional based in Hawassa with 10 years of experience. Skills include fastapi, Git, Python, Node.js.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0207",
+    "city": "Mekelle",
+    "raw_skills": [
+      "GIT",
+      "docker",
+      "FastAPI"
+    ],
+    "resume_text": "Samuel Tesfaye is a software professional based in Mekelle with 2 years of experience. Skills include GIT, docker, FastAPI.",
+    "years_exp": 2
+  },
+  {
+    "candidate_id": "C0208",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "React",
+      "JS",
+      "JAVA",
+      "docker",
+      "GIT"
+    ],
+    "resume_text": "Hana Alemu is a software professional based in Addis Ababa with 1 years of experience. Skills include React, JS, JAVA, docker, GIT.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0209",
+    "city": "Jimma",
+    "raw_skills": [
+      "HTML",
+      "GIT",
+      "Docker"
+    ],
+    "resume_text": "Sara Alemu is a software professional based in Jimma with 6 years of experience. Skills include HTML, GIT, Docker.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0210",
+    "city": "Mekelle",
+    "raw_skills": [
+      "css",
+      "HTML",
+      "Node.js",
+      "Docker",
+      "JAVA"
+    ],
+    "resume_text": "Hana Tesfaye is a software professional based in Mekelle with 2 years of experience. Skills include css, HTML, Node.js, Docker, JAVA.",
+    "years_exp": 2
+  },
+  {
+    "candidate_id": "C0211",
+    "city": "Mekelle",
+    "raw_skills": [
+      "javascript",
+      "NodeJS",
+      "Docker"
+    ],
+    "resume_text": "Rahel Alemu is a software professional based in Mekelle with 1 years of experience. Skills include javascript, NodeJS, Docker.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0212",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "GIT",
+      "css"
+    ],
+    "resume_text": "Abebe Tesfaye is a software professional based in Dire Dawa with 8 years of experience. Skills include GIT, css.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0213",
+    "city": "Jimma",
+    "raw_skills": [
+      "CSS",
+      "FastAPI"
+    ],
+    "resume_text": "Abebe Tadesse is a software professional based in Jimma with 6 years of experience. Skills include CSS, FastAPI.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0214",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "SQL",
+      "Amazon Web Services",
+      "NodeJS",
+      "javascript"
+    ],
+    "resume_text": "Samuel Kebede is a software professional based in Bahir Dar with 4 years of experience. Skills include SQL, Amazon Web Services, NodeJS, javascript.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0215",
+    "city": "Hawassa",
+    "raw_skills": [
+      "react",
+      "HTML",
+      "AWS",
+      "css"
+    ],
+    "resume_text": "Yonas Haile is a software professional based in Hawassa with 5 years of experience. Skills include react, HTML, AWS, css.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0216",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "JAVA",
+      "Amazon Web Services",
+      "CSS",
+      "docker",
+      "NodeJS"
+    ],
+    "resume_text": "Abebe Getachew is a software professional based in Dire Dawa with 9 years of experience. Skills include JAVA, Amazon Web Services, CSS, docker, NodeJS.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0217",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "GIT",
+      "react",
+      "Java",
+      "Docker",
+      "SQL"
+    ],
+    "resume_text": "Dawit Getachew is a software professional based in Dire Dawa with 4 years of experience. Skills include GIT, react, Java, Docker, SQL.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0218",
+    "city": "Gondar",
+    "raw_skills": [
+      "Amazon Web Services",
+      "sql",
+      "JavaScript"
+    ],
+    "resume_text": "Daniel Bekele is a software professional based in Gondar with 11 years of experience. Skills include Amazon Web Services, sql, JavaScript.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0219",
+    "city": "Mekelle",
+    "raw_skills": [
+      "CSS",
+      "docker",
+      "html"
+    ],
+    "resume_text": "Yonas Mekonnen is a software professional based in Mekelle with 10 years of experience. Skills include CSS, docker, html.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0220",
+    "city": "Jimma",
+    "raw_skills": [
+      "Java",
+      "FastAPI"
+    ],
+    "resume_text": "Liya Getachew is a software professional based in Jimma with 8 years of experience. Skills include Java, FastAPI.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0221",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "GIT",
+      "html"
+    ],
+    "resume_text": "Sara Alemu is a software professional based in Bahir Dar with 10 years of experience. Skills include GIT, html.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0222",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "ReactJS",
+      "FastAPI",
+      "html",
+      "GIT"
+    ],
+    "resume_text": "Samuel Tesfaye is a software professional based in Addis Ababa with 1 years of experience. Skills include ReactJS, FastAPI, html, GIT.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0223",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Amazon Web Services",
+      "javascript"
+    ],
+    "resume_text": "Samuel Haile is a software professional based in Bahir Dar with 5 years of experience. Skills include Amazon Web Services, javascript.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0224",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "JAVA",
+      "Amazon Web Services",
+      "react",
+      "FastAPI"
+    ],
+    "resume_text": "Hana Tesfaye is a software professional based in Bahir Dar with 5 years of experience. Skills include JAVA, Amazon Web Services, react, FastAPI.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0225",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "PYTHON",
+      "JavaScript",
+      "CSS",
+      "Java"
+    ],
+    "resume_text": "Rahel Haile is a software professional based in Dire Dawa with 1 years of experience. Skills include PYTHON, JavaScript, CSS, Java.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0226",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Amazon Web Services",
+      "react",
+      "Docker",
+      "Node.js",
+      "fastapi"
+    ],
+    "resume_text": "Daniel Kebede is a software professional based in Bahir Dar with 5 years of experience. Skills include Amazon Web Services, react, Docker, Node.js, fastapi.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0227",
+    "city": "Jimma",
+    "raw_skills": [
+      "ReactJS",
+      "SQL",
+      "JS"
+    ],
+    "resume_text": "Liya Getachew is a software professional based in Jimma with 0 years of experience. Skills include ReactJS, SQL, JS.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0228",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "JS",
+      "sql",
+      "Amazon Web Services",
+      "FastAPI",
+      "JAVA"
+    ],
+    "resume_text": "Dawit Alemu is a software professional based in Dire Dawa with 3 years of experience. Skills include JS, sql, Amazon Web Services, FastAPI, JAVA.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0229",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "GIT",
+      "CSS",
+      "JavaScript",
+      "NodeJS"
+    ],
+    "resume_text": "Meron Haile is a software professional based in Bahir Dar with 10 years of experience. Skills include GIT, CSS, JavaScript, NodeJS.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0230",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "FastAPI",
+      "docker",
+      "html"
+    ],
+    "resume_text": "Hana Kebede is a software professional based in Dire Dawa with 11 years of experience. Skills include FastAPI, docker, html.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0231",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "AWS",
+      "sql",
+      "NodeJS"
+    ],
+    "resume_text": "Dawit Haile is a software professional based in Bahir Dar with 8 years of experience. Skills include AWS, sql, NodeJS.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0232",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "NodeJS",
+      "ReactJS",
+      "docker",
+      "fastapi",
+      "Amazon Web Services"
+    ],
+    "resume_text": "Liya Bekele is a software professional based in Dire Dawa with 0 years of experience. Skills include NodeJS, ReactJS, docker, fastapi, Amazon Web Services.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0233",
+    "city": "Hawassa",
+    "raw_skills": [
+      "React",
+      "sql"
+    ],
+    "resume_text": "Rahel Kebede is a software professional based in Hawassa with 9 years of experience. Skills include React, sql.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0234",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Git",
+      "Amazon Web Services",
+      "fastapi",
+      "CSS",
+      "JS"
+    ],
+    "resume_text": "Sara Tadesse is a software professional based in Bahir Dar with 12 years of experience. Skills include Git, Amazon Web Services, fastapi, CSS, JS.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0235",
+    "city": "Jimma",
+    "raw_skills": [
+      "sql",
+      "python",
+      "AWS"
+    ],
+    "resume_text": "Rahel Mekonnen is a software professional based in Jimma with 1 years of experience. Skills include sql, python, AWS.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0236",
+    "city": "Adama",
+    "raw_skills": [
+      "CSS",
+      "Git",
+      "Docker",
+      "Node.js"
+    ],
+    "resume_text": "Rahel Tesfaye is a software professional based in Adama with 3 years of experience. Skills include CSS, Git, Docker, Node.js.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0237",
+    "city": "Mekelle",
+    "raw_skills": [
+      "JAVA",
+      "SQL",
+      "HTML"
+    ],
+    "resume_text": "Liya Alemu is a software professional based in Mekelle with 9 years of experience. Skills include JAVA, SQL, HTML.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0238",
+    "city": "Mekelle",
+    "raw_skills": [
+      "CSS",
+      "NodeJS",
+      "React"
+    ],
+    "resume_text": "Samuel Bekele is a software professional based in Mekelle with 10 years of experience. Skills include CSS, NodeJS, React.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0239",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "HTML",
+      "Docker",
+      "css",
+      "Amazon Web Services"
+    ],
+    "resume_text": "Samuel Haile is a software professional based in Bahir Dar with 9 years of experience. Skills include HTML, Docker, css, Amazon Web Services.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0240",
+    "city": "Gondar",
+    "raw_skills": [
+      "css",
+      "JS"
+    ],
+    "resume_text": "Meron Haile is a software professional based in Gondar with 5 years of experience. Skills include css, JS.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0241",
+    "city": "Jimma",
+    "raw_skills": [
+      "react",
+      "AWS",
+      "sql",
+      "JAVA",
+      "Git"
+    ],
+    "resume_text": "Meron Tesfaye is a software professional based in Jimma with 3 years of experience. Skills include react, AWS, sql, JAVA, Git.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0242",
+    "city": "Gondar",
+    "raw_skills": [
+      "NodeJS",
+      "AWS"
+    ],
+    "resume_text": "Abebe Tesfaye is a software professional based in Gondar with 0 years of experience. Skills include NodeJS, AWS.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0243",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "NodeJS",
+      "SQL",
+      "javascript",
+      "Java"
+    ],
+    "resume_text": "Samuel Mekonnen is a software professional based in Bahir Dar with 10 years of experience. Skills include NodeJS, SQL, javascript, Java.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0244",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Docker",
+      "HTML",
+      "JavaScript"
+    ],
+    "resume_text": "Abebe Getachew is a software professional based in Mekelle with 11 years of experience. Skills include Docker, HTML, JavaScript.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0245",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "FastAPI",
+      "HTML",
+      "Amazon Web Services"
+    ],
+    "resume_text": "Rahel Tesfaye is a software professional based in Bahir Dar with 9 years of experience. Skills include FastAPI, HTML, Amazon Web Services.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0246",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "React",
+      "Docker"
+    ],
+    "resume_text": "Hana Getachew is a software professional based in Bahir Dar with 7 years of experience. Skills include React, Docker.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0247",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "Docker",
+      "Node.js",
+      "HTML"
+    ],
+    "resume_text": "Hana Alemu is a software professional based in Dire Dawa with 4 years of experience. Skills include Docker, Node.js, HTML.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0248",
+    "city": "Adama",
+    "raw_skills": [
+      "Docker",
+      "Git",
+      "AWS"
+    ],
+    "resume_text": "Rahel Alemu is a software professional based in Adama with 10 years of experience. Skills include Docker, Git, AWS.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0249",
+    "city": "Jimma",
+    "raw_skills": [
+      "Java",
+      "NodeJS",
+      "ReactJS",
+      "SQL",
+      "JS"
+    ],
+    "resume_text": "Dawit Tesfaye is a software professional based in Jimma with 5 years of experience. Skills include Java, NodeJS, ReactJS, SQL, JS.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0250",
+    "city": "Adama",
+    "raw_skills": [
+      "sql",
+      "HTML",
+      "Python",
+      "react",
+      "AWS"
+    ],
+    "resume_text": "Yonas Mekonnen is a software professional based in Adama with 11 years of experience. Skills include sql, HTML, Python, react, AWS.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0251",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "docker",
+      "Git",
+      "css"
+    ],
+    "resume_text": "Daniel Bekele is a software professional based in Dire Dawa with 5 years of experience. Skills include docker, Git, css.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0252",
+    "city": "Hawassa",
+    "raw_skills": [
+      "ReactJS",
+      "python",
+      "html",
+      "docker"
+    ],
+    "resume_text": "Hana Bekele is a software professional based in Hawassa with 0 years of experience. Skills include ReactJS, python, html, docker.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0253",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "SQL",
+      "JavaScript"
+    ],
+    "resume_text": "Samuel Tesfaye is a software professional based in Bahir Dar with 4 years of experience. Skills include SQL, JavaScript.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0254",
+    "city": "Jimma",
+    "raw_skills": [
+      "SQL",
+      "Docker"
+    ],
+    "resume_text": "Daniel Alemu is a software professional based in Jimma with 9 years of experience. Skills include SQL, Docker.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0255",
+    "city": "Jimma",
+    "raw_skills": [
+      "Git",
+      "CSS",
+      "PYTHON",
+      "SQL",
+      "Node.js"
+    ],
+    "resume_text": "Sara Tesfaye is a software professional based in Jimma with 1 years of experience. Skills include Git, CSS, PYTHON, SQL, Node.js.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0256",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "Node.js",
+      "Java",
+      "css",
+      "sql"
+    ],
+    "resume_text": "Dawit Haile is a software professional based in Dire Dawa with 8 years of experience. Skills include Node.js, Java, css, sql.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0257",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Amazon Web Services",
+      "CSS"
+    ],
+    "resume_text": "Yonas Tesfaye is a software professional based in Mekelle with 11 years of experience. Skills include Amazon Web Services, CSS.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0258",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "JS",
+      "Git",
+      "CSS",
+      "React"
+    ],
+    "resume_text": "Rahel Kebede is a software professional based in Dire Dawa with 2 years of experience. Skills include JS, Git, CSS, React.",
+    "years_exp": 2
+  },
+  {
+    "candidate_id": "C0259",
+    "city": "Gondar",
+    "raw_skills": [
+      "Node.js",
+      "css",
+      "Python",
+      "fastapi",
+      "docker"
+    ],
+    "resume_text": "Sara Bekele is a software professional based in Gondar with 5 years of experience. Skills include Node.js, css, Python, fastapi, docker.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0260",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "Node.js",
+      "react"
+    ],
+    "resume_text": "Yonas Tesfaye is a software professional based in Dire Dawa with 1 years of experience. Skills include Node.js, react.",
+    "years_exp": 1
+  },
+  {
+    "candidate_id": "C0261",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Java",
+      "javascript",
+      "FastAPI",
+      "Amazon Web Services"
+    ],
+    "resume_text": "Hana Haile is a software professional based in Mekelle with 12 years of experience. Skills include Java, javascript, FastAPI, Amazon Web Services.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0262",
+    "city": "Adama",
+    "raw_skills": [
+      "Git",
+      "AWS",
+      "React",
+      "fastapi"
+    ],
+    "resume_text": "Liya Tadesse is a software professional based in Adama with 7 years of experience. Skills include Git, AWS, React, fastapi.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0263",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "JAVA",
+      "PYTHON"
+    ],
+    "resume_text": "Abebe Mekonnen is a software professional based in Dire Dawa with 10 years of experience. Skills include JAVA, PYTHON.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0264",
+    "city": "Adama",
+    "raw_skills": [
+      "Docker",
+      "Amazon Web Services",
+      "Python"
+    ],
+    "resume_text": "Yonas Tesfaye is a software professional based in Adama with 8 years of experience. Skills include Docker, Amazon Web Services, Python.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0265",
+    "city": "Jimma",
+    "raw_skills": [
+      "AWS",
+      "JS",
+      "GIT",
+      "HTML"
+    ],
+    "resume_text": "Abebe Mekonnen is a software professional based in Jimma with 11 years of experience. Skills include AWS, JS, GIT, HTML.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0266",
+    "city": "Jimma",
+    "raw_skills": [
+      "react",
+      "sql",
+      "html"
+    ],
+    "resume_text": "Liya Bekele is a software professional based in Jimma with 10 years of experience. Skills include react, sql, html.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0267",
+    "city": "Mekelle",
+    "raw_skills": [
+      "ReactJS",
+      "Node.js"
+    ],
+    "resume_text": "Meron Haile is a software professional based in Mekelle with 3 years of experience. Skills include ReactJS, Node.js.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0268",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Java",
+      "docker",
+      "javascript",
+      "fastapi",
+      "css"
+    ],
+    "resume_text": "Dawit Tesfaye is a software professional based in Bahir Dar with 7 years of experience. Skills include Java, docker, javascript, fastapi, css.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0269",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "css",
+      "Git",
+      "Python",
+      "ReactJS"
+    ],
+    "resume_text": "Hana Tesfaye is a software professional based in Bahir Dar with 12 years of experience. Skills include css, Git, Python, ReactJS.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0270",
+    "city": "Jimma",
+    "raw_skills": [
+      "html",
+      "SQL"
+    ],
+    "resume_text": "Sara Alemu is a software professional based in Jimma with 8 years of experience. Skills include html, SQL.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0271",
+    "city": "Gondar",
+    "raw_skills": [
+      "JavaScript",
+      "AWS",
+      "CSS"
+    ],
+    "resume_text": "Abebe Getachew is a software professional based in Gondar with 8 years of experience. Skills include JavaScript, AWS, CSS.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0272",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Java",
+      "HTML",
+      "JavaScript",
+      "sql",
+      "Git"
+    ],
+    "resume_text": "Abebe Mekonnen is a software professional based in Bahir Dar with 3 years of experience. Skills include Java, HTML, JavaScript, sql, Git.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0273",
+    "city": "Hawassa",
+    "raw_skills": [
+      "python",
+      "Node.js",
+      "GIT",
+      "docker",
+      "FastAPI"
+    ],
+    "resume_text": "Hana Alemu is a software professional based in Hawassa with 0 years of experience. Skills include python, Node.js, GIT, docker, FastAPI.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0274",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Amazon Web Services",
+      "NodeJS",
+      "python",
+      "ReactJS"
+    ],
+    "resume_text": "Meron Mekonnen is a software professional based in Bahir Dar with 4 years of experience. Skills include Amazon Web Services, NodeJS, python, ReactJS.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0275",
+    "city": "Hawassa",
+    "raw_skills": [
+      "Node.js",
+      "docker",
+      "ReactJS",
+      "fastapi",
+      "GIT"
+    ],
+    "resume_text": "Rahel Bekele is a software professional based in Hawassa with 4 years of experience. Skills include Node.js, docker, ReactJS, fastapi, GIT.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0276",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "docker",
+      "SQL",
+      "Node.js",
+      "python"
+    ],
+    "resume_text": "Daniel Haile is a software professional based in Dire Dawa with 9 years of experience. Skills include docker, SQL, Node.js, python.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0277",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "Node.js",
+      "javascript",
+      "ReactJS"
+    ],
+    "resume_text": "Abebe Haile is a software professional based in Dire Dawa with 12 years of experience. Skills include Node.js, javascript, ReactJS.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0278",
+    "city": "Jimma",
+    "raw_skills": [
+      "NodeJS",
+      "ReactJS",
+      "GIT"
+    ],
+    "resume_text": "Abebe Mekonnen is a software professional based in Jimma with 5 years of experience. Skills include NodeJS, ReactJS, GIT.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0279",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "GIT",
+      "React",
+      "Amazon Web Services"
+    ],
+    "resume_text": "Liya Bekele is a software professional based in Dire Dawa with 9 years of experience. Skills include GIT, React, Amazon Web Services.",
+    "years_exp": 9
+  },
+  {
+    "candidate_id": "C0280",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "Python",
+      "fastapi",
+      "AWS"
+    ],
+    "resume_text": "Abebe Tesfaye is a software professional based in Addis Ababa with 3 years of experience. Skills include Python, fastapi, AWS.",
+    "years_exp": 3
+  },
+  {
+    "candidate_id": "C0281",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "Python",
+      "css",
+      "Node.js",
+      "GIT"
+    ],
+    "resume_text": "Dawit Alemu is a software professional based in Bahir Dar with 12 years of experience. Skills include Python, css, Node.js, GIT.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0282",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "NodeJS",
+      "CSS",
+      "docker",
+      "AWS"
+    ],
+    "resume_text": "Samuel Tesfaye is a software professional based in Dire Dawa with 4 years of experience. Skills include NodeJS, CSS, docker, AWS.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0283",
+    "city": "Jimma",
+    "raw_skills": [
+      "Node.js",
+      "CSS",
+      "PYTHON",
+      "docker"
+    ],
+    "resume_text": "Liya Kebede is a software professional based in Jimma with 4 years of experience. Skills include Node.js, CSS, PYTHON, docker.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0284",
+    "city": "Hawassa",
+    "raw_skills": [
+      "JAVA",
+      "javascript",
+      "React"
+    ],
+    "resume_text": "Liya Mekonnen is a software professional based in Hawassa with 7 years of experience. Skills include JAVA, javascript, React.",
+    "years_exp": 7
+  },
+  {
+    "candidate_id": "C0285",
+    "city": "Gondar",
+    "raw_skills": [
+      "react",
+      "CSS",
+      "JS",
+      "Java"
+    ],
+    "resume_text": "Hana Alemu is a software professional based in Gondar with 0 years of experience. Skills include react, CSS, JS, Java.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0286",
+    "city": "Gondar",
+    "raw_skills": [
+      "NodeJS",
+      "Docker",
+      "Amazon Web Services",
+      "HTML",
+      "Java"
+    ],
+    "resume_text": "Abebe Getachew is a software professional based in Gondar with 11 years of experience. Skills include NodeJS, Docker, Amazon Web Services, HTML, Java.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0287",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "Java",
+      "SQL"
+    ],
+    "resume_text": "Rahel Tesfaye is a software professional based in Addis Ababa with 4 years of experience. Skills include Java, SQL.",
+    "years_exp": 4
+  },
+  {
+    "candidate_id": "C0288",
+    "city": "Jimma",
+    "raw_skills": [
+      "fastapi",
+      "JS"
+    ],
+    "resume_text": "Meron Kebede is a software professional based in Jimma with 2 years of experience. Skills include fastapi, JS.",
+    "years_exp": 2
+  },
+  {
+    "candidate_id": "C0289",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "Git",
+      "Docker",
+      "NodeJS"
+    ],
+    "resume_text": "Liya Haile is a software professional based in Addis Ababa with 6 years of experience. Skills include Git, Docker, NodeJS.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0290",
+    "city": "Jimma",
+    "raw_skills": [
+      "HTML",
+      "SQL",
+      "css",
+      "ReactJS"
+    ],
+    "resume_text": "Sara Mekonnen is a software professional based in Jimma with 11 years of experience. Skills include HTML, SQL, css, ReactJS.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0291",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "PYTHON",
+      "docker",
+      "JavaScript",
+      "SQL"
+    ],
+    "resume_text": "Daniel Haile is a software professional based in Bahir Dar with 0 years of experience. Skills include PYTHON, docker, JavaScript, SQL.",
+    "years_exp": 0
+  },
+  {
+    "candidate_id": "C0292",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "javascript",
+      "Amazon Web Services",
+      "css",
+      "sql"
+    ],
+    "resume_text": "Abebe Mekonnen is a software professional based in Bahir Dar with 10 years of experience. Skills include javascript, Amazon Web Services, css, sql.",
+    "years_exp": 10
+  },
+  {
+    "candidate_id": "C0293",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "JAVA",
+      "NodeJS",
+      "Amazon Web Services",
+      "Python",
+      "sql"
+    ],
+    "resume_text": "Hana Getachew is a software professional based in Bahir Dar with 5 years of experience. Skills include JAVA, NodeJS, Amazon Web Services, Python, sql.",
+    "years_exp": 5
+  },
+  {
+    "candidate_id": "C0294",
+    "city": "Bahir Dar",
+    "raw_skills": [
+      "javascript",
+      "html"
+    ],
+    "resume_text": "Liya Bekele is a software professional based in Bahir Dar with 12 years of experience. Skills include javascript, html.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0295",
+    "city": "Addis Ababa",
+    "raw_skills": [
+      "fastapi",
+      "HTML",
+      "Amazon Web Services",
+      "ReactJS",
+      "Git"
+    ],
+    "resume_text": "Liya Mekonnen is a software professional based in Addis Ababa with 6 years of experience. Skills include fastapi, HTML, Amazon Web Services, ReactJS, Git.",
+    "years_exp": 6
+  },
+  {
+    "candidate_id": "C0296",
+    "city": "Hawassa",
+    "raw_skills": [
+      "Node.js",
+      "css",
+      "React",
+      "GIT",
+      "HTML"
+    ],
+    "resume_text": "Daniel Kebede is a software professional based in Hawassa with 12 years of experience. Skills include Node.js, css, React, GIT, HTML.",
+    "years_exp": 12
+  },
+  {
+    "candidate_id": "C0297",
+    "city": "Dire Dawa",
+    "raw_skills": [
+      "JS",
+      "docker"
+    ],
+    "resume_text": "Dawit Tadesse is a software professional based in Dire Dawa with 11 years of experience. Skills include JS, docker.",
+    "years_exp": 11
+  },
+  {
+    "candidate_id": "C0298",
+    "city": "Mekelle",
+    "raw_skills": [
+      "Python",
+      "GIT",
+      "HTML",
+      "FastAPI",
+      "Docker"
+    ],
+    "resume_text": "Daniel Alemu is a software professional based in Mekelle with 8 years of experience. Skills include Python, GIT, HTML, FastAPI, Docker.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0299",
+    "city": "Mekelle",
+    "raw_skills": [
+      "docker",
+      "SQL",
+      "CSS",
+      "Amazon Web Services"
+    ],
+    "resume_text": "Hana Tesfaye is a software professional based in Mekelle with 8 years of experience. Skills include docker, SQL, CSS, Amazon Web Services.",
+    "years_exp": 8
+  },
+  {
+    "candidate_id": "C0300",
+    "city": "Jimma",
+    "raw_skills": [
+      "JAVA",
+      "React",
+      "python",
+      "Amazon Web Services",
+      "sql"
+    ],
+    "resume_text": "Samuel Kebede is a software professional based in Jimma with 0 years of experience. Skills include JAVA, React, python, Amazon Web Services, sql.",
+    "years_exp": 0
+  }
+]
